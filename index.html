@@ -9,15 +9,15 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="내신마루 문제은행 | 중학교 영어 내신 대비">
 <meta property="og:description" content="중1·중2·중3 영어 문법 단원평가와 학년 통합 시험지 PDF, 정답·해설 포함">
-<meta property="og:image" content="https://yccarrot1013.github.io/nasinmaru/pv2/g1_u1-1.jpg">
+<meta property="og:image" content="https://yccarrot1013.github.io/nasinmaru/g1_u1-1.jpg">
 <meta property="og:url" content="https://yccarrot1013.github.io/nasinmaru/">
 <link rel="canonical" href="https://yccarrot1013.github.io/nasinmaru/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231d43d8'/%3E%3Ctext x='16' y='22' font-size='17' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='700'%3E%EB%A7%88%3C/text%3E%3C/svg%3E">
 <meta name="claude:search" content="중학생을 위한 내신 대비 문제은행 사이트. 학교급과 과목을 고르면 2022 개정 교육과정에 맞춘 중1~중3 영어 문법 단원평가와 학년 통합 시험지 PDF를 미리 보고 내려받을 수 있다. 파란 상단 배너와 시험지 카드 목록으로 된 기출·문제은행 스타일의 교육 사이트.">
 <style>
-@font-face{font-family:Paperlogy;src:url(fonts/Paperlogy-Regular.ttf) format("truetype");font-weight:400;font-display:swap}
-@font-face{font-family:Paperlogy;src:url(fonts/Paperlogy-SemiBold.ttf) format("truetype");font-weight:600;font-display:swap}
-@font-face{font-family:Paperlogy;src:url(fonts/Paperlogy-ExtraBold.ttf) format("truetype");font-weight:800;font-display:swap}
+@font-face{font-family:Paperlogy;src:url(Paperlogy-Regular.ttf) format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:Paperlogy;src:url(Paperlogy-SemiBold.ttf) format("truetype");font-weight:600;font-display:swap}
+@font-face{font-family:Paperlogy;src:url(Paperlogy-ExtraBold.ttf) format("truetype");font-weight:800;font-display:swap}
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1424);--soft:light-dark(#eef2ff,#182040);--ink:light-dark(#141a2e,#eef1fb);--mut:light-dark(#5b6380,#a5adc8);--line:light-dark(#dfe3ef,#2a3356);--blue:light-dark(#1d43d8,#4f74ff);--blue2:light-dark(#163198,#9fb3ff);--hot:#ff5b2e;--card:light-dark(#fff,#161d36);--lo:#1f8a54;--mid:#1d43d8;--hi:#d3302a}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -105,8 +105,8 @@ header{border-bottom:1px solid var(--line);background:var(--bg);position:sticky;
         </div>
       </div>
       <div class="papers" aria-hidden="true">
-        <img src="pv2/g1_u1-1.jpg" alt="">
-        <img src="pv2/g2_total-1.jpg" alt="">
+        <img src="g1_u1-1.jpg" alt="">
+        <img src="g2_total-1.jpg" alt="">
         <span class="stamp">중1·중2·중3<br>학년별</span>
       </div>
     </div>
@@ -237,8 +237,8 @@ for(const g of [1,2,3]){
 }
 [['mix_low','하','통합형',4,'객관식 10 · 주관식 5 · 서술형 5'],['mc_low','하','객관식형',3,'객관식 20문항'],['mix_mid','중','통합형',4,'객관식 10 · 주관식 5 · 서술형 5'],['mc_mid','중','객관식형',3,'객관식 20문항'],['mix_high','상','통합형',4,'객관식 10 · 주관식 5 · 서술형 5'],['mc_high','상','객관식형',3,'객관식 20문항']]
  .forEach(([id,lv,k,pg,c])=>PAPERS.push({id,dir:1,gr:'전학년',kind:'전학년 종합',pages:pg,title:`종합 영문법 ${k} [${lv}]`,desc:'중학 핵심 문법 전 범위 종합 점검',comp:c,lv,tag:lv}));
-const pv=p=>p.dir===2?`pv2/${p.id}`:`pv/${p.id}`;
-const pdf=p=>p.dir===2?`pdf2/${p.id}.pdf`:`pdf/grammar_${p.id}.pdf`;
+const pv=p=>p.dir===2?`${p.id}`:`${p.id}`;
+const pdf=p=>p.dir===2?`${p.id}.pdf`:`grammar_${p.id}.pdf`;
 const GC={'중1':'#1f8a54','중2':'#1d43d8','중3':'#7a3ae0','전학년':'#d3302a'};
 const SUBJ=[['영','영어','문법 문제은행',1],['수','수학','',0],['국','국어','',0],['과','과학','',0],['사','사회','',0],['역','역사','',0],['도','도덕','',0],['기','기술·가정','',0],['한','한문','',0]];
 const $=s=>document.querySelector(s);
